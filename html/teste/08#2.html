@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Página de Registro Estilizada</title>
+    <style>
+        
+        /* Estilos gerais da página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #606068;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Centralizando e estilizando o container do formulário */
+        form {
+            background-color: #70aaa5;
+            max-width: 450px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333333;
+        }
+
+        /* Organização dos campos */
+        fieldset {
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #555;
+            padding: 0 5px;
+        }
+
+        .campo {
+            margin-bottom: 12px;
+        }
+
+        /* Estilizando os rótulos (labels) e inputs de texto/email/senha */
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #000000;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Garante que o padding não estoure a largura */
+        }
+
+        /* Efeito de foco quando o usuário clica no input */
+        input:focus {
+            outline: none;
+            border-color: #007BFF;
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+        }
+
+        /* Estilizando o botão de envio */
+        button[type="submit"] {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Mudança de cor ao passar o mouse no botão */
+        button[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="/enviar-cadastro" method="POST">
+        
+        <h1>Cadastro</h1>
+
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+            
+            <div class="campo">
+                <label for="fname">Nome:</label>
+                <input type="text" id="fname" name="fname" required placeholder="Digite seu nome">
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required placeholder="seu@email.com">
+            </div>
+
+            <div class="campo">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" required>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Gênero</legend>
+            <div class="campo">
+                <input type="radio" id="genero-m" name="genero" value="masculino">
+                <label for="genero-m" style="display:inline;">Masculino</label>
+            </div>
+            <div class="campo">
+                <input type="radio" id="genero-f" name="genero" value="feminino">
+                <label for="genero-f" style="display:inline;">Feminino</label>
+            </div>
+        </fieldset>
+
+        <div class="campo" style="margin-bottom: 20px;">
+            <input type="checkbox" id="termos" name="termos" required>
+            <label for="termos" style="display:inline;">Concordo com os termos de uso</label>
+        </div>
+        <input type="button" onclick="alert('teste!')" value="ga!">
+        <button type="submit">Cadastrar</button>
+
+  
+    </form>
+
+</body>
+</html>

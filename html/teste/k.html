@@ -1,0 +1,13 @@
+<script>
+    const formulario = document.getElementById('meuFormulario');
+
+    formulario.name.addEventListener('submit', function(event) {
+        // Evita que o navegador tente enviar para um link inexistente gerando o Erro 405
+        event.preventDefault(); 
+
+        alert('Cadastro realizado com sucesso!');
+        
+        // Se quiser redirecionar via JavaScript para outra página:
+        // window.location.href = "sucesso.html";
+    });
+</script>
